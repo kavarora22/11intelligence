@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=EB+Garamond:wght@700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-obsidian-500 text-white font-sans antialiased;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+
+  /* Neon glow effects */
+  .glow-crimson {
+    box-shadow: 0 0 10px rgba(255, 0, 51, 0.5),
+      0 0 20px rgba(255, 0, 51, 0.3),
+      0 0 30px rgba(255, 0, 51, 0.2);
+  }
+
+  .glow-emerald {
+    box-shadow: 0 0 10px rgba(0, 255, 159, 0.5),
+      0 0 20px rgba(0, 255, 159, 0.3),
+      0 0 30px rgba(0, 255, 159, 0.2);
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 10px rgba(0, 217, 255, 0.5),
+      0 0 20px rgba(0, 217, 255, 0.3),
+      0 0 30px rgba(0, 217, 255, 0.2);
+  }
+
+  /* Breathing border animation */
+  .border-breathe-crimson {
+    border: 1px solid #FF0033;
+    animation: breathe-crimson 3s ease-in-out infinite;
+  }
+
+  .border-breathe-emerald {
+    border: 1px solid #00FF9F;
+    animation: breathe-emerald 3s ease-in-out infinite;
+  }
+
+  /* Terminal styling */
+  .terminal {
+    @apply font-mono text-sm bg-obsidian-400 border border-emerald/30 rounded;
+    text-shadow: 0 0 5px rgba(0, 255, 159, 0.5);
+  }
+
+  /* Custom scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-obsidian-400;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-emerald/30 rounded;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-emerald/50;
+  }
+}
+
+@layer utilities {
+
+  /* Text glow utilities */
+  .text-glow-crimson {
+    text-shadow: 0 0 10px rgba(255, 0, 51, 0.8),
+      0 0 20px rgba(255, 0, 51, 0.5);
+  }
+
+  .text-glow-emerald {
+    text-shadow: 0 0 10px rgba(0, 255, 159, 0.8),
+      0 0 20px rgba(0, 255, 159, 0.5);
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 10px rgba(0, 217, 255, 0.8),
+      0 0 20px rgba(0, 217, 255, 0.5);
+  }
+
+  .stranger-text {
+    font-family: 'EB Garamond', serif;
+    font-weight: 800;
+    color: #e62222;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    text-shadow:
+      0 0 2px #e62222,
+      0 0 10px rgba(230, 34, 34, 0.8),
+      0 0 20px rgba(230, 34, 34, 0.5),
+      0 0 30px rgba(230, 34, 34, 0.3);
+    line-height: 0.9;
+  }
+
+  .stranger-title {
+    font-family: 'EB Garamond', serif;
+    font-weight: 700;
+    color: #e62222;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    text-shadow: 0 0 10px rgba(230, 34, 34, 0.5);
+  }
+}
+
+/* Keyframe animations */
+@keyframes breathe-crimson {
+
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(255, 0, 51, 0.5),
+      0 0 10px rgba(255, 0, 51, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 20px rgba(255, 0, 51, 0.8),
+      0 0 30px rgba(255, 0, 51, 0.5),
+      0 0 40px rgba(255, 0, 51, 0.3);
+  }
+}
+
+@keyframes breathe-emerald {
+
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(0, 255, 159, 0.5),
+      0 0 10px rgba(0, 255, 159, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 20px rgba(0, 255, 159, 0.8),
+      0 0 30px rgba(0, 255, 159, 0.5),
+      0 0 40px rgba(0, 255, 159, 0.3);
+  }
+}
