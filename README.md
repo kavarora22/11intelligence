@@ -1,73 +1,33 @@
-# React + TypeScript + Vite
+Uncovering the "Upside Down" of Corporate ESG Claims
+11-i is a high-fidelity ESG auditing platform designed for junior analysts at startup advisory and M&A firms. While most tools trust corporate sustainability reports at face value, 11-i acts as a "Rift" between the polished public narrative and the hidden data reality. By cross-referencing SEC filings with live satellite emission data, we expose greenwashing before it becomes a valuation liability.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚩 The Problem: The Corporate "Mind Flayer"
+Junior analysts struggle to verify if a company’s sustainability claims (Net Zero by 2030, Carbon Neutrality, etc.) in SEC 10-K filings actually match their operational footprint.
 
-Currently, two official plugins are available:
+Manual Audits take weeks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Discrepancies are hidden in footnotes.
 
-## React Compiler
+Greenwashing creates massive financial and regulatory risk.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✨ The Solution: 11-i
+Our tool provides a "Red-Team" audit of corporate filings using:
 
-## Expanding the ESLint configuration
+The Rift View: A side-by-side comparison of 10-K text vs. actual satellite data.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Risk Heatmaps: Visualizing ESG discrepancies across 10 critical categories.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+HNL-AI Console: A terminal-driven auditing engine that "scans" for data hallucinations.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🛠 Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+| Layer | Technology | Role in 11-i |
+| :--- | :--- | :--- |
+| **Frontend** | **React 18 (Vite)** + **TS** | High-performance dashboard core. |
+| **IDE / Builder** | **Trae AI** | Used **Trae's "Builder Mode"** to scaffold the multi-page architecture and refactor the complex "Risk-to-Color" state management logic for the synth-wave theme. |
+| **Styling** | **Tailwind CSS** | Custom Obsidian/Synth-wave Theme. |
+| **Animations** | **Framer Motion** | Breathing glow & glitch effects. |
+| **Charts** | **Recharts** | Neon high-contrast variants. |
+| **Red-Team Data** | **Climate TRACE v7** | Satellite Asset Tracking (Live API). |
+| **Agentic Workflow** | **Google Antigravity** | Managed the Red-Teaming agents that perform the cross-reference audits. |
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
